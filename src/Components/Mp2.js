@@ -9,23 +9,23 @@ export default function Mp2(props) {
         
 
     }
-    const divstyle={
-        display:"flex",
-        gap:"20px",
-        overflowX: "hidden",
-        
+    const divstyle = {
+  display: "flex",
+  gap: "20px",
+  overflowX: "auto",
+  
+};
 
-    }
   return (
     <div style={{marginLeft:"30px"}}>
         <h6><p style={{color:"white" , fontSize:"20px"}}>{props.heading}</p></h6>
-        <div style={divstyle}>
-            <img src={props.img1} style={imgstyle}/>
-            <img src={props.img2} style={imgstyle}/>
-            <img src={props.img3} style={imgstyle}/>
-            <img src={props.img4} style={imgstyle}/>
-            <img src={props.img5} style={imgstyle}/>
-            <img src={props.img6} style={imgstyle}/>
+        <div className="movie-row" style={divstyle}>
+            {props.genre.map(function(elem){
+                return <a href={elem.trailer} target='_blank'><img src={elem.img} style={imgstyle}/></a>
+            })
+                
+            }
+            
 
         </div>
       

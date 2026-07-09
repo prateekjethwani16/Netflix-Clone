@@ -68,6 +68,60 @@ export default function Mp1() {
         height:"33px",
         width:"68px"
     }
+    const bollywoodBlockbusters = [
+  {
+    img: Dhurandar,
+    trailer: "https://www.youtube.com/watch?v=BKOVzHcjEIo"
+  },
+  {
+    img: CE,
+    trailer: "https://www.youtube.com/watch?v=hZGR5Sj1Bfo"
+  },
+  {
+    img: HNY,
+    trailer: "https://www.youtube.com/watch?v=JGHwANkQFrg"
+  },
+  {
+    img: KHNH,
+    trailer: "https://www.youtube.com/watch?v=tVMAQAsjsOU"
+  },
+  {
+    img: TJMM,
+    trailer: "https://www.youtube.com/watch?v=JzGGF4JPFIQ"
+  },
+  {
+    img: YJHD,
+    trailer: "https://www.youtube.com/watch?v=Rbp2XUSeUNE"
+  }
+];
+
+
+const americanDramas = [
+  {
+    img: GaG,
+    trailer: "https://www.youtube.com/watch?v=T-tsnIjKV58"
+  },
+  {
+    img: GG,
+    trailer: "https://www.youtube.com/watch?v=RkX-99jZAxc"
+  },
+  {
+    img: TS,
+    trailer: "https://www.youtube.com/watch?v=jOpoPPIRtdQ"
+  },
+  {
+    img: TO,
+    trailer: "https://www.youtube.com/watch?v=tNcDHWpselE"
+  },
+  {
+    img: YS,
+    trailer: "https://www.youtube.com/watch?v=FStMMcj-RiA"
+  },
+  {
+    img: XO,
+    trailer: "https://www.youtube.com/watch?v=vP9C33H6G3E"
+  }
+];
   return (
     <div style={{margin:"0px" , padding:"0px", backgroundColor:"black"}}>
         <nav style={navbar1} >
@@ -90,8 +144,8 @@ export default function Mp1() {
     <div style={{position:"absolute", top:"36vh",left:"3vw",width:"40vw"}}><img src={flogo} style={{ width:"30vw"}}/>
    <p style={{color:"white"}} >Friends is a popular American sitcom that aired from 1994 to 2004. The show follows six close friends — Rachel Green, Ross Geller, Monica Geller, Chandler Bing, Joey Tribbiani, and Phoebe Buffay — as they navigate life, love, careers, and friendship in New York City.</p>
       </div>
-      <Mp2 heading={"Bollywood Blockbusters"} img1={Dhurandar} img2={CE} img3={YJHD} img4={TJMM} img5={KHNH} img6={HNY}/>
-      <Mp2 heading={"US TV Comedies"} img1={GaG} img2={GG} img3={YS} img4={TS} img5={TO} img6={XO}/>
+      <Mp2 heading={"Bollywood Blockbusters"} genre={bollywoodBlockbusters}/>
+      <Mp2 heading={"US TV Comedies"} genre={americanDramas}/>
       
     </div>
   )

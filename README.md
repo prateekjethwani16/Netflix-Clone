@@ -123,12 +123,12 @@ The browser should automatically open to `http://localhost:3000`. If it doesn't,
 - Introductory video plays automatically (4.4 seconds)
 - After video: Profile selection UI appears
 - "Who's Watching?" heading with 4 profile options:
-  - Profile 1 (clickable → navigates to Home)
-  - Profile 2, 3, 4 (display only)
+  - All profiles are clickable and navigate to Home page
+  - Profile 1, 2, 3, 4 (all with navigation functionality)
 
 **User Interaction:**
 1. Wait for or skip the intro video (4.4s auto-transition)
-2. Click on "Profile 1" image
+2. Click on any profile image
 3. **Expected Result:** Redirects to Home page (`/select/home`)
 
 ### Page 3: Netflix Home (`/select/home`) - Mp1 Component
@@ -141,16 +141,18 @@ The browser should automatically open to `http://localhost:3000`. If it doesn't,
 - "Play" button (opens YouTube link in new tab)
 - Show description text
 - Content rows powered by `Mp2` component:
-  - "Bollywood Blockbusters" - 6 movie thumbnails
-  - "US TV Comedies" - 6 TV show thumbnails
+  - "Bollywood Blockbusters" - 6 movie thumbnails with YouTube trailers
+  - "US TV Comedies" - 6 TV show thumbnails with YouTube trailers
+- All movie/TV show thumbnails are clickable and open their respective trailers on YouTube in a new tab
 
 **Navigation Menu Items:**
 - Home | Shows | Movies | Popular (currently display-only, no functionality)
 
 **User Interaction:**
 1. View content rows with movie/TV show thumbnails
-2. Click "Play" button
-3. **Expected Result:** Opens YouTube Friends playlist in new browser tab
+2. Click any movie/TV show thumbnail to watch its trailer on YouTube
+3. Click "Play" button to watch Friends playlist on YouTube
+4. **Expected Result:** Opens respective YouTube trailers in new browser tab
 
 ## 📂 Project Structure
 
@@ -220,7 +222,6 @@ npm test
 
 ### Current Limitations
 - Navigation menu items (Shows, Movies, Popular) are placeholders without functionality
-- Profile 2, 3, and 4 do not navigate anywhere on click
 - FAQ accordion items don't expand on click
 - No backend integration - this is a static frontend demo
 

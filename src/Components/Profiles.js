@@ -66,9 +66,9 @@ export default function Profiles() {
 
         <div style={rowStyle}>
           <div><Link to={"\home"}><img src={profile1} style={imgstyle} /></Link><p style={{color:"grey", fontSize:"20px"}}>Profile 1</p></div>
-          <div><img src={profile2} style={imgstyle} /><p style={{color:"grey",  fontSize:"20px"}}>Profile 2</p></div>
-          <div><img src={profile3} style={imgstyle} /><p style={{color:"grey", fontSize:"20px"}}>Profile 3</p></div>
-          <div><img src={profile4} style={imgstyle} /><p style={{color:"grey", fontSize:"20px"}}>Profile 4</p></div>
+          <div><Link to={"\home"}><img src={profile2} style={imgstyle} /></Link><p style={{color:"grey",  fontSize:"20px"}}>Profile 2</p></div>
+          <div><Link to={"\home"}><img src={profile3} style={imgstyle} /></Link><p style={{color:"grey", fontSize:"20px"}}>Profile 3</p></div>
+          <div><Link to={"\home"}><img src={profile4} style={imgstyle} /></Link><p style={{color:"grey", fontSize:"20px"}}>Profile 4</p></div>
         </div>
       </div>
 
